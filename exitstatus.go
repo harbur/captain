@@ -7,7 +7,7 @@ const (
 	// TagFailed represents a failure to tag a docker image
 	TagFailed = 2
 
-	// NonExistImage represents the existance of a docker image tag
+	// NonExistImage represents the existence of a docker image tag
 	NonExistImage = 3
 
 	// TestFailed represents test failure
